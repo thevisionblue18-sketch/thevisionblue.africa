@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The VisionBlue – Gallery</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="visionblue.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="The VisionBlue LOGO.png" alt="The VisionBlue Logo">
+        <div>
+            <h1>The VisionBlue</h1>
+            <p><em>Through Plight into Light</em></p>
+        </div>
+    </div>
+    <button class="dark-toggle" id="darkToggle">Dark mode</button>
+</header>
+
+<nav>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <div class="nav-links" id="navLinks">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Team</a>
+        <a href="donate.html">Donate</a>
+        <a href="index.html#impact">Impact</a>
+        <a href="index.html#contact">Contact</a>
+    </div>
+</nav>
+
+<section>
+    <h2>Gallery</h2>
+    <p>A glimpse into our work, our girls, and the communities we serve.</p>
+
+    <div class="gallery-grid">
+        <img src="gallery1.jpg" alt="Training session">
+        <img src="gallery2.jpg" alt="Small business startup">
+        <img src="gallery3.jpg" alt="Health and hygiene workshop">
+        <img src="gallery4.jpg" alt="Mentoring and follow-up">
+        <img src="gallery5.jpg" alt="Community gathering">
+        <img src="gallery6.jpg" alt="Young women in training">
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 The VisionBlue – Through Plight into Light</p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+const darkToggle = document.getElementById('darkToggle');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+});
+
+darkToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    darkToggle.textContent = document.body.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The VisionBlue – Our Team</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="visionblue.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="The VisionBlue LOGO.png" alt="The VisionBlue Logo">
+        <div>
+            <h1>The VisionBlue</h1>
+            <p><em>Through Plight into Light</em></p>
+        </div>
+    </div>
+    <button class="dark-toggle" id="darkToggle">Dark mode</button>
+</header>
+
+<nav>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <div class="nav-links" id="navLinks">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Team</a>
+        <a href="donate.html">Donate</a>
+        <a href="index.html#impact">Impact</a>
+        <a href="index.html#contact">Contact</a>
+    </div>
+</nav>
+
+<section>
+    <h2>Our Team</h2>
+    <p>
+        The VisionBlue is led by committed women and men from Cameroon and the diaspora who share a passion
+        for dignity, responsibility, and community.
+    </p>
+
+    <div class="team-grid">
+        <div class="card">
+            <img src="team1.jpg" alt="Team member 1">
+            <h3>Ms. Maryanne M. Gwaabe</h3>
+            <p class="role">Founder & Executive Director</p>
+            <p>Leads the strategic vision of The VisionBlue and accompanies beneficiaries and partners across Cameroon.</p>
+        </div>
+
+        <div class="card">
+            <img src="team2.jpg" alt="Team member 2">
+            <h3>Program Coordinator</h3>
+            <p class="role">Programs & Training</p>
+            <p>Oversees skills training, mentoring, and follow-up with beneficiaries in Bamenda and Yaoundé.</p>
+        </div>
+
+        <div class="card">
+            <img src="team3.jpg" alt="Team member 3">
+            <h3>Finance & Grants Officer</h3>
+            <p class="role">Grants & Accountability</p>
+            <p>Manages grants, refunds, and the “Aid to Aid” sustainability model.</p>
+        </div>
+
+        <div class="card">
+            <img src="team4.jpg" alt="Team member 4">
+            <h3>Psychosocial Support Lead</h3>
+            <p class="role">Health & Wellbeing</p>
+            <p>Coordinates psychological support, health talks, and hygiene education for girls and young mothers.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 The VisionBlue – Through Plight into Light</p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+const darkToggle = document.getElementById('darkToggle');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+});
+
+darkToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    darkToggle.textContent = document.body.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The VisionBlue – Donate</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="visionblue.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="The VisionBlue LOGO.png" alt="The VisionBlue Logo">
+        <div>
+            <h1>The VisionBlue</h1>
+            <p><em>Through Plight into Light</em></p>
+        </div>
+    </div>
+    <button class="dark-toggle" id="darkToggle">Dark mode</button>
+</header>
+
+<nav>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <div class="nav-links" id="navLinks">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Team</a>
+        <a href="donate.html">Donate</a>
+        <a href="index.html#impact">Impact</a>
+        <a href="index.html#contact">Contact</a>
+    </div>
+</nav>
+
+<section>
+    <h2>Donate</h2>
+    <p>
+        Your support helps young women and girls move from plight into light. Every contribution—small or large—helps us
+        provide training, mentoring, health support, and opportunities for independence.
+    </p>
+
+    <div class="card">
+        <h3>One-time Donation</h3>
+        <p>Support a girl’s training, a startup grant, or a health and hygiene kit.</p>
+        <a href="#" class="button">Donate via Bank / PayPal (placeholder)</a>
+    </div>
+
+    <div class="card">
+        <h3>Monthly Supporter</h3>
+        <p>Become a monthly supporter and accompany a girl through her entire journey.</p>
+        <a href="#" class="button">Set up Monthly Support (placeholder)</a>
+    </div>
+
+    <div class="card">
+        <h3>Partner With Us</h3>
+        <p>
+            Are you an organization, foundation, or community group? We welcome partnerships for training, grants,
+            and joint projects in Cameroon.
+        </p>
+        <a href="index.html#contact" class="button">Contact Us</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 The VisionBlue – Through Plight into Light</p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+const darkToggle = document.getElementById('darkToggle');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+});
+
+darkToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    darkToggle.textContent = document.body.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+});
+</script>
+
+</body>
+</html>

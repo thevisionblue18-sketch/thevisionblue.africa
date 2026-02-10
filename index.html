@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>The VisionBlue – Through Plight into Light</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="visionblue.css">
+</head>
+
+<body>
+
+<header>
+    <div class="header-left">
+        <img src="The VisionBlue LOGO.png" alt="The VisionBlue Logo">
+        <div>
+            <h1>The VisionBlue</h1>
+            <p><em>Through Plight into Light</em></p>
+        </div>
+    </div>
+    <button class="dark-toggle" id="darkToggle">Dark mode</button>
+</header>
+
+<nav>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+    <div class="nav-links" id="navLinks">
+        <a href="index.html#home">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#programs">Programs</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="team.html">Team</a>
+        <a href="donate.html">Donate</a>
+        <a href="index.html#impact">Impact</a>
+        <a href="index.html#contact">Contact</a>
+    </div>
+</nav>
+
+<div class="hero" id="home">
+    <h1>Empowering Young Women and Girls in Cameroon</h1>
+    <p>From vulnerability to independence through skills, mentoring, and opportunity.</p>
+    <a class="button" href="donate.html">Support a Girl</a>
+    <a class="button" href="team.html">Partner With Us</a>
+</div>
+
+<section>
+    <h2>Who We Are</h2>
+    <p>
+        The VisionBlue is a non-profit, non-governmental organization founded in 2018 to empower young women and girls in Cameroon,
+        especially those between the ages of 15 and 25 who face poverty, displacement, lack of education, and social exclusion.
+    </p>
+</section>
+
+<section id="about">
+    <h2>Mission & Vision</h2>
+    <div class="mission-vision">
+        <div class="card">
+            <h3>Our Mission</h3>
+            <p>
+                To accompany young women and girls in Cameroon from vulnerability into dignity by providing skills, mentoring,
+                psychosocial support, and opportunities that enable them to become economically independent and socially empowered.
+            </p>
+        </div>
+        <div class="card">
+            <h3>Our Vision</h3>
+            <p>
+                A Cameroon where every young woman, regardless of background or displacement, can build a life of freedom,
+                responsibility, and solidarity—becoming a source of light for others in her community.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>What We Do</h2>
+    <div class="card">
+        <ul>
+            <li>Professional and vocational training</li>
+            <li>Business start-up grants</li>
+            <li>Mentoring and supervision</li>
+            <li>Health and hygiene education</li>
+            <li>Psychological and social support</li>
+            <li>Scholarships and school assistance</li>
+        </ul>
+    </div>
+</section>
+
+<section id="programs">
+    <h2>Our Programs</h2>
+
+    <div class="card">
+        <h3>Skills & Training</h3>
+        <p>
+            We offer hands-on training in IT, tailoring, beauty, catering, agriculture, and small trade. 
+            Our training centers in Bamenda and Yaoundé provide safe learning spaces for girls who have been displaced or marginalized.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Business Grants</h3>
+        <p>
+            Through our “Aid to Aid” model, we provide partially refundable micro-grants that help young women start small businesses.
+            As they grow, they support other girls entering the program.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Mentoring & Follow-up</h3>
+        <p>
+            Every beneficiary is paired with a mentor who guides her through training, business setup, and personal development.
+            Our mentors ensure accountability, emotional support, and long-term success.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Health & Hygiene</h3>
+        <p>
+            We run health talks, menstrual hygiene workshops, and psychological support sessions for girls and young mothers.
+            We also distribute hygiene kits to vulnerable communities.
+        </p>
+    </div>
+
+</section>
+
+<section id="impact">
+    <h2>Our Impact Model</h2>
+    <p>
+        Our “Aid to Aid” model ensures sustainability: once established, beneficiaries help others through refunds, mentoring,
+        and knowledge sharing, creating a growing circle of solidarity and support.
+    </p>
+</section>
+
+<section id="donate">
+    <h2>Support Our Work</h2>
+    <div class="card">
+        <p>
+            Your support helps young women and girls move from plight into light. 
+            Every contribution—small or large—helps us provide training, mentoring, health support, and opportunities for independence.
+        </p>
+        <a class="button" href="donate.html">Donate Now</a>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <div class="card">
+        <p><strong>Email:</strong> thevisionblue@gmail.com</p>
+        <p><strong>Website:</strong> thevisionblue.org</p>
+        <p><strong>Italy:</strong> +39 392 845 6152</p>
+        <p><strong>Germany:</strong> +49 1521 4617930</p>
+        <p><strong>Cameroon:</strong> Bamenda &amp; Yaoundé</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 The VisionBlue – Through Plight into Light</p>
+</footer>
+
+<script>
+const menuToggle = document.getElementById('menuToggle');
+const navLinks = document.getElementById('navLinks');
+const darkToggle = document.getElementById('darkToggle');
+
+menuToggle.addEventListener('click', () => {
+    navLinks.classList.toggle('show');
+});
+
+darkToggle.addEventListener('click', () => {
+    document.body.classList.toggle('dark');
+    darkToggle.textContent = document.body.classList.contains('dark') ? 'Light mode' : 'Dark mode';
+});
+</script>
+
+</body>
+</html>
